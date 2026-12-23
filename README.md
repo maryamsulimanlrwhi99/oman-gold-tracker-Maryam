@@ -51,3 +51,19 @@ Install the required dependencies:
 
 ```bash
 npm install
+
+
+## Security Implemented
+
+### 1. Input Validation
+Only 18, 21, 22 and 24 are allowed for karat.
+Invalid input returns 400 Bad Request.
+
+### 2. CORS
+Only http://localhost:4200 is allowed, AllowAnyOrigin was removed.
+
+### 3. XSS Protection
+No innerHTML is used. Angular output encoding is used.
+
+### 4. SQL Injection
+Not applicable - no database, in-memory list only.
